@@ -4,6 +4,8 @@
 
 Пиксельная онлайн-игра по вселенной И.Н.М.Т.: выбор Симболаров и Обджектов, эмоции, чат, приватные комнаты и исследование острова.
 
+[![Сыграть сейчас в браузере](https://img.shields.io/badge/▶%20Сыграть%20сейчас%20в%20браузере-2ea44f?style=for-the-badge)](https://vt72983.github.io/INMT-TOWN/)
+
 ## Скачать (`v1.0.0-alfa`)
 
 - **Windows:** [INMT-Town.exe](https://github.com/vt72983/INMT-TOWN/releases/download/alfa/INMT-Town.exe)
